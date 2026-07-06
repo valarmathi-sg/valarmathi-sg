@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #000000;
+  --color-secondary: #515f74;
+  --color-tertiary: #008080;
+  --color-background-app: #f7f9fb;
+  --color-on-surface: #191c1e;
+  --color-on-surface-variant: #45464d;
+  --color-surface-bright: #f7f9fb;
+  --color-surface-container-low: #f2f4f6;
+  --color-primary-container: #131b2e;
+  --color-on-primary-container: #7c839b;
+  --color-outline-variant: #c6c6cd;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+}
+
+@layer utilities {
+  .tonal-layer-1 {
+    box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05);
+    background-color: #ffffff;
+    border: 1px solid rgba(118, 119, 125, 0.1);
+  }
+  
+  .card-hover:hover {
+    box-shadow: 0px 8px 30px rgba(15, 23, 42, 0.1);
+    transform: scale(1.01);
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .timeline-line::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #c6c6cd;
+  }
+}
+
